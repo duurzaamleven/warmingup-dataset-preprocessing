@@ -10,7 +10,7 @@ Deltares; licentie, meldplicht en herkomst van het archief staan in
 pijplijn ervan maakt.
 
 Alle kolomnamen volgen de conventie
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit): eenheid na de dubbele
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit): eenheid na de dubbele
 underscore, `_cum` alleen voor een meterstand op een moment (komt in deze dataset niet voor).
 
 Types, rijaantallen en schema's in dit document zijn afgelezen uit de echte volledige-run-uitvoer
